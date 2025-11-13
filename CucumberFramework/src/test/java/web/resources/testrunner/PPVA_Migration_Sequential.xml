@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="OneFramework Suite" data-provider-thread-count="1">
+    <listeners>
+
+        <listener class-name="listeners.RetryListener" />
+    </listeners>
+    <test name="WebTestCase">
+        <parameter name="browserType" value="Chrome" />
+        <parameter name="runMode" value="local" />
+        <parameter name="appUnderTest" value="oms.com.prod" />
+        <!--        If executing on remote mode plz Enable below parameters   -->
+        <parameter name="os" value="Windows" />
+        <parameter name="osVersion" value="11" />
+        <parameter name="browserVersion" value="latest" />
+
+        <classes>
+            <class name="web.resources.testrunner.PPVA_Migration_Test_Runner" />
+        </classes>
+    </test>
+    <!-- Test -->
+</suite>

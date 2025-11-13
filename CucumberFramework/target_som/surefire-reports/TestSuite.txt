@@ -1,0 +1,89 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 26, Failures: 5, Errors: 0, Skipped: 0, Time elapsed: 1004 s <<< FAILURE! -- in TestSuite
+web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario["Validate print popup in Order Summary", "Verify SOM Regression Scenarios"](20) -- Time elapsed: 93.61 s <<< FAILURE!
+java.lang.AssertionError: Element not visible after 30 seconds: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //a[contains(@aria-label,'Click to view order summary')]' (tried for 30 second(s) with 500 milliseconds interval)
+	at org.testng.Assert.fail(Assert.java:111)
+	at genericwrappers.GenericWrapper.webdriverWaitElementToBeVisible(GenericWrapper.java:1122)
+	at genericwrappers.GenericWrapper.clickByWebelement(GenericWrapper.java:188)
+	at web.pageobjects.sompages.SOMOrderResultsPage.clickOnOrderNumber(SOMOrderResultsPage.java:192)
+	at web.stepdefinitions.SOM_Regression_TestSteps.perform_click_action_on_order_number(SOM_Regression_TestSteps.java:177)
+	at ✽.Perform click action on Order Number(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:173)
+
+web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario["Cancel order from backroom pick", "Verify SOM Regression Scenarios"](22) -- Time elapsed: 106.6 s <<< FAILURE!
+java.lang.AssertionError: Element not visible after 30 seconds: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: (//span[text()='Start Backroom Pick'])[1]' (tried for 30 second(s) with 500 milliseconds interval)
+	at org.testng.Assert.fail(Assert.java:111)
+	at genericwrappers.GenericWrapper.webdriverWaitElementToBeVisible(GenericWrapper.java:1122)
+	at web.pageobjects.sompages.SOMOrderResultsPage.clickStartBackroomPickup(SOMOrderResultsPage.java:381)
+	at web.stepdefinitions.SOM_Regression_TestSteps.selects_start_backroom_pick(SOM_Regression_TestSteps.java:242)
+	at ✽.Selects Start Backroom Pick(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:323)
+
+web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario["Verify Advanced search with Customer name and Fulfillment", "Verify SOM Regression Scenarios"](22) -- Time elapsed: 108.2 s <<< FAILURE!
+org.openqa.selenium.NoSuchElementException: 
+no such element: Unable to locate element: {"method":"xpath","selector":"(//span[@uid='lblName'])[1]"}
+  (Session info: chrome=133.0.6943.54)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.12.1', revision: '8e34639b11'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1557c19a4baf6faa3360406ea79650979bec87fb, findElement {using=xpath, value=(//span[@uid='lblName'])[1]}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 133.0.6943.54, chrome: {chromedriverVersion: 133.0.6943.53 (9a80935019b0..., userDataDir: C:\Windows\proxy\scoped_dir...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, networkConnectionEnabled: false, optimalHubUrl: hub-usw.browserstack.com, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true, webdriver.remote.sessionid: 1557c19a4baf6faa3360406ea79...}
+Session ID: 1557c19a4baf6faa3360406ea79650979bec87fb
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:359)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:353)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy39.getText(Unknown Source)
+	at web.pageobjects.sompages.SOMOrderResultsPage.verifyNameIsMatched(SOMOrderResultsPage.java:134)
+	at web.stepdefinitions.SOM_Regression_TestSteps.verify_order_search_results_for_and(SOM_Regression_TestSteps.java:74)
+	at ✽.Verify Order Search Results for "pamela" and "larocque"(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:63)
+
+web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario["Cancel order from customer pick", "Verify SOM Regression Scenarios"](24) -- Time elapsed: 360.6 s <<< FAILURE!
+java.lang.AssertionError: Element not visible after 30 seconds: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: (//span[text()='Start Backroom Pick'])[1]' (tried for 30 second(s) with 500 milliseconds interval)
+	at org.testng.Assert.fail(Assert.java:111)
+	at genericwrappers.GenericWrapper.webdriverWaitElementToBeVisible(GenericWrapper.java:1122)
+	at web.pageobjects.sompages.SOMOrderResultsPage.clickStartBackroomPickup(SOMOrderResultsPage.java:381)
+	at web.stepdefinitions.SOM_Regression_TestSteps.selects_start_backroom_pick(SOM_Regression_TestSteps.java:242)
+	at ✽.Selects Start Backroom Pick(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:338)
+
+web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario["Validate the all scenarios in search results page", "Verify SOM Regression Scenarios"](26) -- Time elapsed: 719.0 s <<< FAILURE!
+org.openqa.selenium.NoSuchElementException: 
+no such element: Unable to locate element: {"method":"xpath","selector":"(//span[@uid='lblName'])[1]"}
+  (Session info: chrome=133.0.6943.54)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.12.1', revision: '8e34639b11'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [22c5885cadc2379f3d68ccc30567435ec7805dc9, findElement {using=xpath, value=(//span[@uid='lblName'])[1]}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 133.0.6943.54, chrome: {chromedriverVersion: 133.0.6943.53 (9a80935019b0..., userDataDir: C:\Windows\proxy\scoped_dir...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, networkConnectionEnabled: false, optimalHubUrl: hub-use.browserstack.com, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true, webdriver.remote.sessionid: 22c5885cadc2379f3d68ccc3056...}
+Session ID: 22c5885cadc2379f3d68ccc30567435ec7805dc9
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:359)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:353)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy39.getText(Unknown Source)
+	at web.pageobjects.sompages.SOMOrderResultsPage.verifyNameIsMatched(SOMOrderResultsPage.java:134)
+	at web.stepdefinitions.SOM_Regression_TestSteps.verify_order_search_results_for_and(SOM_Regression_TestSteps.java:74)
+	at ✽.Verify Order Search Results for "pamela" and "larocque"(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:153)
+

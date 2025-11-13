@@ -1,0 +1,341 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuite name="Cucumber" time="995.044" tests="26" skipped="0" failures="5" errors="0">
+<testcase classname="Verify SOM Regression Scenarios" name="Validate No orders found message - Example #1.1" time="273.144">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+When User Navigates to Advance Search page..................................passed
+And Select Ship to Store fulfillment type...................................passed
+And Search Order Using Order Number "1184446488"............................passed
+Then Verify the error message while searching with Incorrect Order Number...passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name=": Expected Returns - Example #1.1" time="268.681">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+Then Selects Status Banner Based on BOPIS or Delivery Status And Verifies Total Number Of Orders For Order Status "Expected Online Order Returns".passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name=": Verify Order Search Resulst for Order Number and Status - Example #1.1" time="275.024">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+When User Navigates to Advance Search page..................................passed
+And Search Order Using Order Number "1184446488" and Order Status...........passed
+And Verify Order Search Results for Order Number and Status "1184446488"....passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name="Validate the all scenarios in search results page - Example #1.1" time="938.132">
+<failure type="org.openqa.selenium.NoSuchElementException" message="no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;(//span[@uid='lblName'])[1]&quot;}&#xa;  (Session info: chrome=133.0.6943.54)&#xa;For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception&#xa;Build info: version: '4.12.1', revision: '8e34639b11'&#xa;System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.2'&#xa;Driver info: org.openqa.selenium.chrome.ChromeDriver&#xa;Command: [22c5885cadc2379f3d68ccc30567435ec7805dc9, findElement {using=xpath, value=(//span[@uid='lblName'])[1]}]&#xa;Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 133.0.6943.54, chrome: {chromedriverVersion: 133.0.6943.53 (9a80935019b0..., userDataDir: C:\Windows\proxy\scoped_dir...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, networkConnectionEnabled: false, optimalHubUrl: hub-use.browserstack.com, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true, webdriver.remote.sessionid: 22c5885cadc2379f3d68ccc3056...}&#xa;Session ID: 22c5885cadc2379f3d68ccc30567435ec7805dc9">
+<![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//span[@uid='lblName'])[1]"}
+  (Session info: chrome=133.0.6943.54)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.12.1', revision: '8e34639b11'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [22c5885cadc2379f3d68ccc30567435ec7805dc9, findElement {using=xpath, value=(//span[@uid='lblName'])[1]}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 133.0.6943.54, chrome: {chromedriverVersion: 133.0.6943.53 (9a80935019b0..., userDataDir: C:\Windows\proxy\scoped_dir...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, networkConnectionEnabled: false, optimalHubUrl: hub-use.browserstack.com, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true, webdriver.remote.sessionid: 22c5885cadc2379f3d68ccc3056...}
+Session ID: 22c5885cadc2379f3d68ccc30567435ec7805dc9
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:359)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:353)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy39.getText(Unknown Source)
+	at web.pageobjects.sompages.SOMOrderResultsPage.verifyNameIsMatched(SOMOrderResultsPage.java:134)
+	at web.stepdefinitions.SOM_Regression_TestSteps.verify_order_search_results_for_and(SOM_Regression_TestSteps.java:74)
+	at ✽.Verify Order Search Results for "pamela" and "larocque"(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:153)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+When User Navigates to Advance Search page..................................skipped
+And Search Order Using First Name "Taylor" and Last Name "Smith" with Order Status.passed
+And Verify Order Search Results for First Name "Taylor" and Last Name "Smith" with Order Status.passed
+Then Verify Search Results tab label........................................passed
+Then Close the Search page..................................................skipped
+And Verify Home Dashboard appears...........................................skipped
+And Search Order Using Order Number "1184516705"............................passed
+And Verify Order Search Results for Order Number "1184516705"...............passed
+And Search Order Using First Name "pamela" and Last Name "larocque".........passed
+Then Verify Order Search Results for "pamela" and "larocque"................failed
+And Search Order Using First Name "pamela", Last Name "larocque" and Phone "603-566-2659".passed
+And Verify Order Search Results for First Name "pamela", Last Name "larocque" and Phone "603-566-2659".passed
+And Search Order on Fulfillment Using First Name "pamela" and Last Name "larocque".passed
+And Apply Search Button.....................................................skipped
+Then Verify the Error message when user search's without providing required fields data.skipped
+And Search Order Using Order Number "1034538975"............................skipped
+Then Verify the error message while searching with Incorrect Order Number...skipped
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name=": Validate Banner Cancellations - Example #1.1" time="307.668">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+Then Selects Status Banner Based on BOPIS or Delivery Status And Verifies Total Number Of Orders For Order Status "Cancellations-Action Required".passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name="Validate the error message while searching Incorrect Order Number - Example #1.1" time="275.565">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+When User Navigates to Advance Search page..................................passed
+And Apply Search Button.....................................................passed
+And Search Order Using Order Number "1034538975"............................passed
+Then Verify the error message while searching with Incorrect Order Number...passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name=": Validate Create Delivery order link - Example #1.1" time="267.295">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+Then Selects Status Banner for BOPIS or Delivery "Create Delivery Orders"...passed
+And Selects Order Fulfillment View..........................................passed
+And Verify Home Dashboard appears...........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name="Verify the Order Search Results for First Name and Order Status - Example #1.1" time="295.905">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+When User Navigates to Advance Search page..................................passed
+And Search Order Using First Name "pamela" and Last Name "larocque" with Order Status.passed
+And Verify Order Search Results for First Name "pamela" and Last Name "larocque" with Order Status.passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name="Validate different banners in SOM - Example #1.1" time="641.742">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+Then Selects Status Banner And Verifies Total Number Of Orders For Order Status "Ready for backroom pick".passed
+Then Close the Status Banner................................................passed
+And Verify Home Dashboard appears...........................................passed
+Then Selects Status Banner Based on BOPIS or Delivery Status And Verifies Total Number Of Orders For Order Status "Ready for Delivery pickup".passed
+Then Selects Status Banner And Verifies Total Number Of Orders For Order Status "Backroom pick in progress".passed
+Then Selects Status Banner And Verifies Total Number Of Orders For Order Status "Ready for customer pickup".passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name=": Validate Banner Ready for customer pickup - Example #1.1" time="210.176">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+Then Selects Status Banner And Verifies Total Number Of Orders For Order Status "Ready for customer pickup".passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name=": Validate Banner Unclaimed Orders - Example #1.1" time="301.412">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+Then Selects Status Banner Based on BOPIS or Delivery Status And Verifies Total Number Of Orders For Order Status "Ship to Store Unclaimed".passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name=": Verify Advanced search with Order Number with Fulfillment - Example #1.1" time="256.189">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+When User Navigates to Advance Search page..................................passed
+And Select Customer Pickup fulfillment type.................................passed
+And Search Order Using Order Number "1184446488"............................passed
+Then Verify Order Search Results for Order Number "1184446488"..............passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name=": Validate Banner Ready for Delivery pickup - Example #1.1" time="244.583">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+Then Selects Status Banner Based on BOPIS or Delivery Status And Verifies Total Number Of Orders For Order Status "Ready for Delivery pickup".passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name=": Validate Banner Backroom pick in progress - Example #1.1" time="260.602">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+Then Selects Status Banner And Verifies Total Number Of Orders For Order Status "Backroom pick in progress".passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name=": Validate Banner Ready for back room pick - Example #1.1" time="234.421">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+Then Selects Status Banner And Verifies Total Number Of Orders For Order Status "Ready for backroom pick".passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name="Validate print popup in Order Summary" time="304.602">
+<failure type="java.lang.AssertionError" message="Element not visible after 30 seconds: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //a[contains(@aria-label,'Click to view order summary')]' (tried for 30 second(s) with 500 milliseconds interval)">
+<![CDATA[java.lang.AssertionError: Element not visible after 30 seconds: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //a[contains(@aria-label,'Click to view order summary')]' (tried for 30 second(s) with 500 milliseconds interval)
+	at org.testng.Assert.fail(Assert.java:111)
+	at genericwrappers.GenericWrapper.webdriverWaitElementToBeVisible(GenericWrapper.java:1122)
+	at genericwrappers.GenericWrapper.clickByWebelement(GenericWrapper.java:188)
+	at web.pageobjects.sompages.SOMOrderResultsPage.clickOnOrderNumber(SOMOrderResultsPage.java:192)
+	at web.stepdefinitions.SOM_Regression_TestSteps.perform_click_action_on_order_number(SOM_Regression_TestSteps.java:177)
+	at ✽.Perform click action on Order Number(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:173)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+Then Selects Status Banner for BOPIS or Delivery "Out for Customer Delivery".passed
+And Perform click action on Order Number....................................failed
+And Perform click action on Reprint Acknowledgement.........................skipped
+Then Verify print window is displayed.......................................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name="Cancel order from backroom pick - Example #1.1" time="314.586">
+<failure type="java.lang.AssertionError" message="Element not visible after 30 seconds: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: (//span[text()='Start Backroom Pick'])[1]' (tried for 30 second(s) with 500 milliseconds interval)">
+<![CDATA[java.lang.AssertionError: Element not visible after 30 seconds: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: (//span[text()='Start Backroom Pick'])[1]' (tried for 30 second(s) with 500 milliseconds interval)
+	at org.testng.Assert.fail(Assert.java:111)
+	at genericwrappers.GenericWrapper.webdriverWaitElementToBeVisible(GenericWrapper.java:1122)
+	at web.pageobjects.sompages.SOMOrderResultsPage.clickStartBackroomPickup(SOMOrderResultsPage.java:381)
+	at web.stepdefinitions.SOM_Regression_TestSteps.selects_start_backroom_pick(SOM_Regression_TestSteps.java:242)
+	at ✽.Selects Start Backroom Pick(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:323)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+Then Selects Status Banner for "Ready for backroom pick"....................passed
+When Selects Start Backroom Pick............................................failed
+And Close print window......................................................skipped
+Then Select Record Shortage and enter cancel reason.........................skipped
+And Verify order is cancelled...............................................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name="Verify Advanced search with Phone Number and Name - Example #1.1" time="289.08">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+When User Navigates to Advance Search page..................................passed
+And Search Order Using First Name "pamela", Last Name "larocque" and Phone "603-566-2659".passed
+And Verify Order Search Results for First Name "pamela", Last Name "larocque" and Phone "603-566-2659".passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name="Validate search results page - Example #1.1" time="274.394">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+When User Navigates to Advance Search page..................................passed
+And Search Order Using First Name "pamela" and Last Name "larocque" with Order Status.passed
+And Verify Order Search Results for First Name "pamela" and Last Name "larocque" with Order Status.passed
+Then Verify Search Results tab label........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name="Validate the error message while searching without Order Number" time="245.441">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+When User Navigates to Advance Search page..................................passed
+And Apply Search Button.....................................................passed
+Then Verify the Error message when user search's without providing required fields data.passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name="Verify Advanced search with the Customer Name - Example #1.1" time="273.94">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+When User Navigates to Advance Search page..................................passed
+And Search Order Using First Name "pamela" and Last Name "larocque".........passed
+Then Verify Order Search Results for "pamela" and "larocque"................passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name="Verify Advanced search with the Order Number - Example #1.1" time="249.804">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+When User Navigates to Advance Search page..................................passed
+And Apply Search Button.....................................................passed
+And Search Order Using Order Number "1184446488"............................passed
+And Verify Order Search Results for Order Number "1184446488"...............passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name="Validate Banner Ship to Store Shipped" time="176.136">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+Then Selects Ship To Store Banner And Verifies Total Number Of Orders For Order Status.passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name="Verify Advanced search with Customer name and Fulfillment - Example #1.1" time="289.361">
+<failure type="org.openqa.selenium.NoSuchElementException" message="no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;(//span[@uid='lblName'])[1]&quot;}&#xa;  (Session info: chrome=133.0.6943.54)&#xa;For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception&#xa;Build info: version: '4.12.1', revision: '8e34639b11'&#xa;System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.2'&#xa;Driver info: org.openqa.selenium.chrome.ChromeDriver&#xa;Command: [1557c19a4baf6faa3360406ea79650979bec87fb, findElement {using=xpath, value=(//span[@uid='lblName'])[1]}]&#xa;Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 133.0.6943.54, chrome: {chromedriverVersion: 133.0.6943.53 (9a80935019b0..., userDataDir: C:\Windows\proxy\scoped_dir...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, networkConnectionEnabled: false, optimalHubUrl: hub-usw.browserstack.com, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true, webdriver.remote.sessionid: 1557c19a4baf6faa3360406ea79...}&#xa;Session ID: 1557c19a4baf6faa3360406ea79650979bec87fb">
+<![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//span[@uid='lblName'])[1]"}
+  (Session info: chrome=133.0.6943.54)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.12.1', revision: '8e34639b11'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1557c19a4baf6faa3360406ea79650979bec87fb, findElement {using=xpath, value=(//span[@uid='lblName'])[1]}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 133.0.6943.54, chrome: {chromedriverVersion: 133.0.6943.53 (9a80935019b0..., userDataDir: C:\Windows\proxy\scoped_dir...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, networkConnectionEnabled: false, optimalHubUrl: hub-usw.browserstack.com, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true, webdriver.remote.sessionid: 1557c19a4baf6faa3360406ea79...}
+Session ID: 1557c19a4baf6faa3360406ea79650979bec87fb
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:359)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:353)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy39.getText(Unknown Source)
+	at web.pageobjects.sompages.SOMOrderResultsPage.verifyNameIsMatched(SOMOrderResultsPage.java:134)
+	at web.stepdefinitions.SOM_Regression_TestSteps.verify_order_search_results_for_and(SOM_Regression_TestSteps.java:74)
+	at ✽.Verify Order Search Results for "pamela" and "larocque"(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:63)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+When User Navigates to Advance Search page..................................passed
+And Search Order on Fulfillment Using First Name "pamela" and Last Name "larocque".passed
+Then Verify Order Search Results for "pamela" and "larocque"................failed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name=": Validate Banner Out for Customer Delivery - Example #1.1" time="311.952">
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+Then Selects Status Banner Based on BOPIS or Delivery Status And Verifies Total Number Of Orders For Order Status "Out for Customer Delivery".passed
+]]></system-out>
+</testcase>
+<testcase classname="Verify SOM Regression Scenarios" name="Cancel order from customer pick - Example #1.1" time="353.444">
+<failure type="java.lang.AssertionError" message="Element not visible after 30 seconds: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: (//span[text()='Start Backroom Pick'])[1]' (tried for 30 second(s) with 500 milliseconds interval)">
+<![CDATA[java.lang.AssertionError: Element not visible after 30 seconds: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: (//span[text()='Start Backroom Pick'])[1]' (tried for 30 second(s) with 500 milliseconds interval)
+	at org.testng.Assert.fail(Assert.java:111)
+	at genericwrappers.GenericWrapper.webdriverWaitElementToBeVisible(GenericWrapper.java:1122)
+	at web.pageobjects.sompages.SOMOrderResultsPage.clickStartBackroomPickup(SOMOrderResultsPage.java:381)
+	at web.stepdefinitions.SOM_Regression_TestSteps.selects_start_backroom_pick(SOM_Regression_TestSteps.java:242)
+	at ✽.Selects Start Backroom Pick(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:338)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Login with Username and Password from SOM.............................passed
+And Verify Home Dashboard appears after Login...............................passed
+When User Navigates to Advance Search page..................................passed
+And Selects Ready for backroom pick checkbox................................passed
+And Search Order Using First Name "pamela" and Last Name "larocque".........passed
+When Selects Start Backroom Pick............................................failed
+And Close print window......................................................skipped
+And Click on Pick All button................................................skipped
+Then Perform click on Yes button............................................skipped
+And Selects Finish Pick button..............................................skipped
+When Perform click on Cancel Entire Order option............................skipped
+And Select cancel reason and choose Inventory Not Found option..............skipped
+And Perform click on OK button on Cancellation Confirmation pop up..........skipped
+Then Verify order is cancelled..............................................skipped
+]]></system-out>
+</testcase>
+</testsuite>

@@ -1,0 +1,31 @@
+framework: testng
+platforms:
+  - browserName: Chrome
+    os: Windows
+    osVersion: 11
+    browserVersion: 133.0
+    chromeOptions:
+      args:
+        - incognito
+        - --start-maximized
+        - --remote-allow-origins=*
+buildName: COM-OMS
+projectName: PPVA_Migration
+networklogs: true
+#performance: true
+testContextOptions:
+  skipSessionName: true
+parallelsPerPlatform: 1
+browserstackLocal: true
+interactiveDebugging: true
+browserStackLocalOptions:
+  - localIdentifier: browserstack_local_identifier
+  - forceLocal: true
+
+testOrchestrationOptions:
+  retryTestsOnFailure:
+    enabled: true
+    maxRetries: 2
+  runPreviouslyFailedFirst: true
+  abortBuildOnFailure:
+    enabled: true

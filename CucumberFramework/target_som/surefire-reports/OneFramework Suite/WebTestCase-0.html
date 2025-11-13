@@ -1,0 +1,389 @@
+<html>
+<head>
+<title>TestNG:  WebTestCase-0</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>WebTestCase-0</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>21/5/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Apr 04 13:39:38 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>997 seconds (997720 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Cancel order from backroom pick", "Verify SOM Regression Scenarios"</td>
+<td><div><pre>java.lang.AssertionError: Element not visible after 30 seconds: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.xpath: (//span[text()=&apos;Start Backroom Pick&apos;])[1]&apos; (tried for 30 second(s) with 500 milliseconds interval)
+	at genericwrappers.GenericWrapper.webdriverWaitElementToBeVisible(GenericWrapper.java:1122)
+	at web.pageobjects.sompages.SOMOrderResultsPage.clickStartBackroomPickup(SOMOrderResultsPage.java:381)
+	at web.stepdefinitions.SOM_Regression_TestSteps.selects_start_backroom_pick(SOM_Regression_TestSteps.java:242)
+	at ✽.Selects Start Backroom Pick(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:323)
+... Removed 1 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace285924952", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace285924952'><pre>java.lang.AssertionError: Element not visible after 30 seconds: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.xpath: (//span[text()=&apos;Start Backroom Pick&apos;])[1]&apos; (tried for 30 second(s) with 500 milliseconds interval)
+	at org.testng.Assert.fail(Assert.java:111)
+	at genericwrappers.GenericWrapper.webdriverWaitElementToBeVisible(GenericWrapper.java:1122)
+	at web.pageobjects.sompages.SOMOrderResultsPage.clickStartBackroomPickup(SOMOrderResultsPage.java:381)
+	at web.stepdefinitions.SOM_Regression_TestSteps.selects_start_backroom_pick(SOM_Regression_TestSteps.java:242)
+	at ✽.Selects Start Backroom Pick(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:323)
+</pre></div></td>
+<td>315</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Advanced search with Customer name and Fulfillment", "Verify SOM Regression Scenarios"</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;(//span[@uid=&apos;lblName&apos;])[1]&quot;}
+  (Session info: chrome=133.0.6943.54)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.12.1&apos;, revision: &apos;8e34639b11&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1557c19a4baf6faa3360406ea79650979bec87fb, findElement {using=xpath, value=(//span[@uid=&apos;lblName&apos;])[1]}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 133.0.6943.54, chrome: {chromedriverVersion: 133.0.6943.53 (9a80935019b0..., userDataDir: C:\Windows\proxy\scoped_dir...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, networkConnectionEnabled: false, optimalHubUrl: hub-usw.browserstack.com, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true, webdriver.remote.sessionid: 1557c19a4baf6faa3360406ea79...}
+Session ID: 1557c19a4baf6faa3360406ea79650979bec87fb
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:359)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:353)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy39.getText(Unknown Source)
+	at web.pageobjects.sompages.SOMOrderResultsPage.verifyNameIsMatched(SOMOrderResultsPage.java:134)
+	at web.stepdefinitions.SOM_Regression_TestSteps.verify_order_search_results_for_and(SOM_Regression_TestSteps.java:74)
+	at ✽.Verify Order Search Results for &quot;pamela&quot; and &quot;larocque&quot;(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:63)
+... Removed 3 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace958416018", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace958416018'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;(//span[@uid=&apos;lblName&apos;])[1]&quot;}
+  (Session info: chrome=133.0.6943.54)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.12.1&apos;, revision: &apos;8e34639b11&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1557c19a4baf6faa3360406ea79650979bec87fb, findElement {using=xpath, value=(//span[@uid=&apos;lblName&apos;])[1]}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 133.0.6943.54, chrome: {chromedriverVersion: 133.0.6943.53 (9a80935019b0..., userDataDir: C:\Windows\proxy\scoped_dir...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, networkConnectionEnabled: false, optimalHubUrl: hub-usw.browserstack.com, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true, webdriver.remote.sessionid: 1557c19a4baf6faa3360406ea79...}
+Session ID: 1557c19a4baf6faa3360406ea79650979bec87fb
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:359)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:353)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy39.getText(Unknown Source)
+	at web.pageobjects.sompages.SOMOrderResultsPage.verifyNameIsMatched(SOMOrderResultsPage.java:134)
+	at web.stepdefinitions.SOM_Regression_TestSteps.verify_order_search_results_for_and(SOM_Regression_TestSteps.java:74)
+	at ✽.Verify Order Search Results for &quot;pamela&quot; and &quot;larocque&quot;(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:63)
+</pre></div></td>
+<td>289</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate the all scenarios in search results page", "Verify SOM Regression Scenarios"</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;(//span[@uid=&apos;lblName&apos;])[1]&quot;}
+  (Session info: chrome=133.0.6943.54)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.12.1&apos;, revision: &apos;8e34639b11&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [22c5885cadc2379f3d68ccc30567435ec7805dc9, findElement {using=xpath, value=(//span[@uid=&apos;lblName&apos;])[1]}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 133.0.6943.54, chrome: {chromedriverVersion: 133.0.6943.53 (9a80935019b0..., userDataDir: C:\Windows\proxy\scoped_dir...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, networkConnectionEnabled: false, optimalHubUrl: hub-use.browserstack.com, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true, webdriver.remote.sessionid: 22c5885cadc2379f3d68ccc3056...}
+Session ID: 22c5885cadc2379f3d68ccc30567435ec7805dc9
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:359)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:353)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy39.getText(Unknown Source)
+	at web.pageobjects.sompages.SOMOrderResultsPage.verifyNameIsMatched(SOMOrderResultsPage.java:134)
+	at web.stepdefinitions.SOM_Regression_TestSteps.verify_order_search_results_for_and(SOM_Regression_TestSteps.java:74)
+	at ✽.Verify Order Search Results for &quot;pamela&quot; and &quot;larocque&quot;(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:153)
+... Removed 3 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace117291087", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace117291087'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;(//span[@uid=&apos;lblName&apos;])[1]&quot;}
+  (Session info: chrome=133.0.6943.54)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.12.1&apos;, revision: &apos;8e34639b11&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [22c5885cadc2379f3d68ccc30567435ec7805dc9, findElement {using=xpath, value=(//span[@uid=&apos;lblName&apos;])[1]}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 133.0.6943.54, chrome: {chromedriverVersion: 133.0.6943.53 (9a80935019b0..., userDataDir: C:\Windows\proxy\scoped_dir...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, networkConnectionEnabled: false, optimalHubUrl: hub-use.browserstack.com, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true, webdriver.remote.sessionid: 22c5885cadc2379f3d68ccc3056...}
+Session ID: 22c5885cadc2379f3d68ccc30567435ec7805dc9
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:359)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:353)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy39.getText(Unknown Source)
+	at web.pageobjects.sompages.SOMOrderResultsPage.verifyNameIsMatched(SOMOrderResultsPage.java:134)
+	at web.stepdefinitions.SOM_Regression_TestSteps.verify_order_search_results_for_and(SOM_Regression_TestSteps.java:74)
+	at ✽.Verify Order Search Results for &quot;pamela&quot; and &quot;larocque&quot;(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:153)
+</pre></div></td>
+<td>939</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate print popup in Order Summary", "Verify SOM Regression Scenarios"</td>
+<td><div><pre>java.lang.AssertionError: Element not visible after 30 seconds: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.xpath: //a[contains(@aria-label,&apos;Click to view order summary&apos;)]&apos; (tried for 30 second(s) with 500 milliseconds interval)
+	at genericwrappers.GenericWrapper.webdriverWaitElementToBeVisible(GenericWrapper.java:1122)
+	at genericwrappers.GenericWrapper.clickByWebelement(GenericWrapper.java:188)
+	at web.pageobjects.sompages.SOMOrderResultsPage.clickOnOrderNumber(SOMOrderResultsPage.java:192)
+	at web.stepdefinitions.SOM_Regression_TestSteps.perform_click_action_on_order_number(SOM_Regression_TestSteps.java:177)
+	at ✽.Perform click action on Order Number(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:173)
+... Removed 1 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace562068729", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace562068729'><pre>java.lang.AssertionError: Element not visible after 30 seconds: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.xpath: //a[contains(@aria-label,&apos;Click to view order summary&apos;)]&apos; (tried for 30 second(s) with 500 milliseconds interval)
+	at org.testng.Assert.fail(Assert.java:111)
+	at genericwrappers.GenericWrapper.webdriverWaitElementToBeVisible(GenericWrapper.java:1122)
+	at genericwrappers.GenericWrapper.clickByWebelement(GenericWrapper.java:188)
+	at web.pageobjects.sompages.SOMOrderResultsPage.clickOnOrderNumber(SOMOrderResultsPage.java:192)
+	at web.stepdefinitions.SOM_Regression_TestSteps.perform_click_action_on_order_number(SOM_Regression_TestSteps.java:177)
+	at ✽.Perform click action on Order Number(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:173)
+</pre></div></td>
+<td>305</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Cancel order from customer pick", "Verify SOM Regression Scenarios"</td>
+<td><div><pre>java.lang.AssertionError: Element not visible after 30 seconds: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.xpath: (//span[text()=&apos;Start Backroom Pick&apos;])[1]&apos; (tried for 30 second(s) with 500 milliseconds interval)
+	at genericwrappers.GenericWrapper.webdriverWaitElementToBeVisible(GenericWrapper.java:1122)
+	at web.pageobjects.sompages.SOMOrderResultsPage.clickStartBackroomPickup(SOMOrderResultsPage.java:381)
+	at web.stepdefinitions.SOM_Regression_TestSteps.selects_start_backroom_pick(SOM_Regression_TestSteps.java:242)
+	at ✽.Selects Start Backroom Pick(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:338)
+... Removed 1 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1897887141", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1897887141'><pre>java.lang.AssertionError: Element not visible after 30 seconds: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.xpath: (//span[text()=&apos;Start Backroom Pick&apos;])[1]&apos; (tried for 30 second(s) with 500 milliseconds interval)
+	at org.testng.Assert.fail(Assert.java:111)
+	at genericwrappers.GenericWrapper.webdriverWaitElementToBeVisible(GenericWrapper.java:1122)
+	at web.pageobjects.sompages.SOMOrderResultsPage.clickStartBackroomPickup(SOMOrderResultsPage.java:381)
+	at web.stepdefinitions.SOM_Regression_TestSteps.selects_start_backroom_pick(SOM_Regression_TestSteps.java:242)
+	at ✽.Selects Start Backroom Pick(file:///C:/Users/saranya.m/ppva_migration_branch/src/test/java/web/resources/features/SOM_Regression.feature:338)
+</pre></div></td>
+<td>353</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: ": Validate Banner Backroom pick in progress", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>261</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify the Order Search Results for First Name and Order Status", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>296</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Advanced search with Phone Number and Name", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>289</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: ": Validate Banner Out for Customer Delivery", "Verify SOM Regression Scenarios"<br/>
+<a href="#Output-800616309" onClick='toggleBox("Output-800616309", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-800616309" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-800616309">
+There are no orders and zero results verified.<br/>
+</div>
+</td>
+<td></td>
+<td>312</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate the error message while searching Incorrect Order Number", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>276</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: ": Validate Banner Unclaimed Orders", "Verify SOM Regression Scenarios"<br/>
+<a href="#Output-208979014" onClick='toggleBox("Output-208979014", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-208979014" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-208979014">
+There are no orders and zero results verified.<br/>
+</div>
+</td>
+<td></td>
+<td>301</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: ": Validate Create Delivery order link", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>267</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Advanced search with the Customer Name", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>274</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate the error message while searching without Order Number", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>246</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: ": Expected Returns", "Verify SOM Regression Scenarios"<br/>
+<a href="#Output-2146635910" onClick='toggleBox("Output-2146635910", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2146635910" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2146635910">
+There are no orders and zero results verified.<br/>
+</div>
+</td>
+<td></td>
+<td>269</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate different banners in SOM", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>642</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Banner Ship to Store Shipped", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>176</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: ": Validate Banner Ready for customer pickup", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>210</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: ": Verify Order Search Resulst for Order Number and Status", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>275</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: ": Validate Banner Cancellations", "Verify SOM Regression Scenarios"<br/>
+<a href="#Output-233493104" onClick='toggleBox("Output-233493104", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-233493104" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-233493104">
+There are no orders and zero results verified.<br/>
+</div>
+</td>
+<td></td>
+<td>308</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate search results page", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>274</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: ": Validate Banner Ready for Delivery pickup", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>245</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: ": Verify Advanced search with Order Number with Fulfillment", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>256</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate No orders found message", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>274</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: ": Validate Banner Ready for back room pick", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>235</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+<tr>
+<td title='web.resources.testrunner.PPVA_Migration_Test_Runner.runScenario()'><b>runScenario</b><br>Test class: web.resources.testrunner.PPVA_Migration_Test_Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Advanced search with the Order Number", "Verify SOM Regression Scenarios"</td>
+<td></td>
+<td>250</td>
+<td>web.resources.testrunner.PPVA_Migration_Test_Runner@7afc4db9</td></tr>
+</table><p>
+</body>
+</html>

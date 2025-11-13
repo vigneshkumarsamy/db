@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="1" parallel="tests" data-provider-thread-count="25" name="Failed suite [OneFramework Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="listeners.RetryListener"/>
+    <listener class-name="listeners.AllureTestNgListener"/>
+  </listeners>
+  <test thread-count="1" parallel="tests" name="WebTestCase-0(failed)" verbose="0">
+    <parameter name="os" value="Windows"/>
+    <parameter name="osVersion" value="11"/>
+    <parameter name="browserVersion" value="latest"/>
+    <parameter name="appUnderTest" value="oms.som.prod"/>
+    <parameter name="runMode" value="local"/>
+    <parameter name="platform" value="0"/>
+    <parameter name="browserType" value="chrome"/>
+    <classes>
+      <class name="web.resources.testrunner.PPVA_Migration_Test_Runner">
+        <methods>
+          <include name="uploadReportAfterSuite"/>
+          <include name="setUpClass"/>
+          <include name="tearDownClass"/>
+          <include name="runScenario" invocation-numbers="5 24 25 11 12"/>
+          <include name="tearDown"/>
+          <include name="getBrowserName"/>
+          <include name="generateReportStartTime"/>
+          <include name="generateReport"/>
+        </methods>
+      </class> <!-- web.resources.testrunner.PPVA_Migration_Test_Runner -->
+    </classes>
+  </test> <!-- WebTestCase-0(failed) -->
+</suite> <!-- Failed suite [OneFramework Suite] -->

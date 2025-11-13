@@ -1,0 +1,1 @@
+Error Message is displayed as expected - You must enter at least one of the following to search for an Order. (Order/PO Number, Shipment Number, Phone Number, Email or First and Last Name.)  

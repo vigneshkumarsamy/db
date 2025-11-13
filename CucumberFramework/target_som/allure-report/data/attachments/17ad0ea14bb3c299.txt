@@ -1,0 +1,1 @@
+Assertion failed: First Result of Order Status is NOT displayed as Expected, Element not visible after 30 seconds: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: (//span[text()='Start Backroom Pick'])[1]' (tried for 30 second(s) with 500 milliseconds interval)

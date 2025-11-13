@@ -1,0 +1,132 @@
+pipeline {
+    agent any
+    parameters {
+        separator(name: 'Web_Testing', sectionHeader: 'web Testing')
+        booleanParam(name: 'skip_stg_web', defaultValue: false,
+                    description: 'Click above to skip web testing stage')
+        separator(name: 'API_Testing', sectionHeader: 'Microservices Testing')
+        booleanParam(name: 'skip_stg_api', defaultValue: false,
+                description: 'Click above to skip microservices testing stage')
+        separator(name: 'Mobile_Testing', sectionHeader: 'Mobile Testing')
+        booleanParam(name: 'skip_stg_mob', defaultValue: false,
+                description: 'Click above to skip mobile testing stage')
+        separator(name: 'POS_Testing', sectionHeader: 'POS Testing')
+        booleanParam(name: 'skip_stg_pos', defaultValue: false,
+                description: 'Click above to skip POS testing stage')
+    }
+    environment {
+        xmlPathAPI = "src/test/java/api/resources/testrunner/Microservices_TestNG.xml"
+        xmlPathWEB = "src/test/java/web/resources/testrunner/SingleBrowserExecute.xml"
+        xmlPathMOB = "src/test/java/mobile/resources/testrunner/Mobile_TestNG.xml"
+        xmlPathPOS = "src/test/java/pos_mobile/resources/testrunner/POS_TestNG.xml"
+    }
+    options {
+        timeout(time: 55, unit: 'MINUTES')
+    }
+    stages {
+        stage('Project Setup') {
+            steps {
+                script {
+                    echo '### Installing Maven Dependencies ###'
+                    bat 'call commonutils/selenium-grid/startseleniumgrid.bat'
+                    withMaven(maven: 'maven-3') {
+                        bat 'mvn install verify -Dmaven.test.skip=true'
+                    }
+                }
+            }
+        }
+        stage('Run web Tests') {
+            when { expression { params.skip_stg_web != true } }
+            steps {
+                script {
+                    echo '### Execute web Test Automation Suite ###'
+                    catchError(buildResult: 'UNSTABLE', stageResult: 'FAILURE') {
+                        withMaven(maven: 'maven-3') {
+                            bat """
+                                mvn test -DsuiteXmlFile='${env.xmlPathWEB}'
+                            """
+                        }
+                    }
+                }
+            }
+        }
+        stage('Run Microservices Tests') {
+            when { expression { params.skip_stg_api != true } }
+            steps {
+                script {
+                    echo '### Execute Microservices Test Automation Suite ###'
+                    catchError(buildResult: 'UNSTABLE', stageResult: 'FAILURE') {
+                        withMaven(maven: 'maven-3') {
+                            bat """
+                                mvn test -DsuiteXmlFile='${env.xmlPathAPI}'
+                            """
+                        }
+                    }
+                }
+            }
+        }
+        stage('Run Mobile Tests') {
+            when { expression { params.skip_stg_mob != true } }
+            steps {
+                script {
+                    echo '### Execute Mobile Test Automation Suite ###'
+                    catchError(buildResult: 'UNSTABLE', stageResult: 'FAILURE') {
+                        withMaven(maven: 'maven-3') {
+                            bat """
+                                mvn test -DsuiteXmlFile='${env.xmlPathMOB}'
+                            """
+                        }
+                    }
+                }
+            }
+        }
+        stage('Run POS Tests') {
+            when { expression { params.skip_stg_pos != true } }
+            steps {
+                script {
+                    echo '### Execute Mobile Test Automation Suite ###'
+                    catchError(buildResult: 'UNSTABLE', stageResult: 'FAILURE') {
+                        withMaven(maven: 'maven-3') {
+                            bat """
+                                mvn test -DsuiteXmlFile='${env.xmlPathPOS}'
+                            """
+                        }
+                    }
+                }
+            }
+        }
+        stage('Reporting') {
+            steps {
+                script {
+                    allure([
+                        includeProperties: false,
+                        jdk: '',
+                        properties: [],
+                        reportBuildPolicy: 'ALWAYS',
+                        results: [[path: 'target/allure-results']]
+                    ])
+                    junit 'target/Reports/*.xml'
+                }
+            }
+        }
+        stage('Upload to Qtest') {
+            steps{
+                submitJUnitTestResultsToqTest([
+                    apiKey: 'bc9bde66-44e3-4c2b-afdc-75414af5bc4b',
+                    qtestURL: 'https://tigerqe260624.qtestnet.com/',
+                    containerID: 41097,
+                    containerType: 'release',
+                    projectID: 15053,
+                    createTestCaseForEachJUnitTestClass: true,
+                    createTestCaseForEachJUnitTestMethod: false,
+                    overwriteExistingTestSteps: true,
+                    parseTestResultsFromTestingTools: true,
+                    parseTestResultsPattern: 'target/Reports/*.xml',
+                    submitToAReleaseAsSettingFromQtest: true,
+                    submitToExistingContainer: false,
+                    utilizeTestResultsFromCITool: false
+                ])
+            }
+        }
+    }
+}

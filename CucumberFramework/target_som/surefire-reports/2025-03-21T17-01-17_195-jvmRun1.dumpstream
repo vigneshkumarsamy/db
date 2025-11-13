@@ -1,0 +1,12 @@
+# Created at 2025-03-21T17:01:36.053
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[[1;34mINFO[0;39m] SDK run started with id: f1b75367-7935-439f-ad1d-07b294eb159a'.
+
+# Created at 2025-03-21T17:01:51.859
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[[1;34mINFO[0;39m] Testhub started with id: n1ab58rgk28g6n6wphcbfsby976sl8nuaundguiw'.
+
+# Created at 2025-03-21T17:16:56.589
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Report successfully generated to target\allure-report'.
+
+# Created at 2025-03-21T17:17:06.714
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Report successfully generated to .\target\allure'.
+
